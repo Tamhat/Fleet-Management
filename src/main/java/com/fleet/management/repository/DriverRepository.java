@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.Driver;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface DriverRepository {
-    Driver save(Driver entity);
-    Optional<Driver> findById(String id);
-    List<Driver> findAll();
-    void deleteById(String id);
-    boolean existsById(String id);
-    long count();
+@Repository
+public interface DriverRepository extends JpaRepository<Driver, String> {
 }

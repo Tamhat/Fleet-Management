@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.ComplianceDocument;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface ComplianceDocumentRepository {
-    ComplianceDocument save(ComplianceDocument entity);
-    Optional<ComplianceDocument> findById(Long id);
-    List<ComplianceDocument> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface ComplianceDocumentRepository extends JpaRepository<ComplianceDocument, Long> {
 }

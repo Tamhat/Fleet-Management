@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.TrafficViolation;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface TrafficViolationRepository {
-    TrafficViolation save(TrafficViolation entity);
-    Optional<TrafficViolation> findById(Long id);
-    List<TrafficViolation> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface TrafficViolationRepository extends JpaRepository<TrafficViolation, Long> {
 }

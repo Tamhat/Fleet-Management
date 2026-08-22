@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.FuelLog;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface FuelLogRepository {
-    FuelLog save(FuelLog entity);
-    Optional<FuelLog> findById(Long id);
-    List<FuelLog> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface FuelLogRepository extends JpaRepository<FuelLog, Long> {
 }

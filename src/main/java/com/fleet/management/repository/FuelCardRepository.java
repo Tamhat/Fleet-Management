@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.FuelCard;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface FuelCardRepository {
-    FuelCard save(FuelCard entity);
-    Optional<FuelCard> findById(Long id);
-    List<FuelCard> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface FuelCardRepository extends JpaRepository<FuelCard, Long> {
 }

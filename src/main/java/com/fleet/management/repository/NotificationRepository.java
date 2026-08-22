@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.Notification;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface NotificationRepository {
-    Notification save(Notification entity);
-    Optional<Notification> findById(Long id);
-    List<Notification> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface NotificationRepository extends JpaRepository<Notification, Long> {
 }

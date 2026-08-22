@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.VehicleInspection;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface VehicleInspectionRepository {
-    VehicleInspection save(VehicleInspection entity);
-    Optional<VehicleInspection> findById(Long id);
-    List<VehicleInspection> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface VehicleInspectionRepository extends JpaRepository<VehicleInspection, Long> {
 }

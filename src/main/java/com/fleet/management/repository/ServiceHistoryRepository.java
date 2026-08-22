@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.ServiceHistory;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface ServiceHistoryRepository {
-    ServiceHistory save(ServiceHistory entity);
-    Optional<ServiceHistory> findById(Long id);
-    List<ServiceHistory> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface ServiceHistoryRepository extends JpaRepository<ServiceHistory, Long> {
 }

@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.IncidentReport;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface IncidentReportRepository {
-    IncidentReport save(IncidentReport entity);
-    Optional<IncidentReport> findById(Long id);
-    List<IncidentReport> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface IncidentReportRepository extends JpaRepository<IncidentReport, Long> {
 }

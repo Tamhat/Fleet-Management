@@ -1,13 +1,9 @@
 package com.fleet.management.repository;
 
-import java.util.List;
-import java.util.Optional;
+import com.fleet.management.entity.TelematicsEvent;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
 
-public interface TelematicsEventRepository {
-    TelematicsEvent save(TelematicsEvent entity);
-    Optional<TelematicsEvent> findById(Long id);
-    List<TelematicsEvent> findAll();
-    void deleteById(Long id);
-    boolean existsById(Long id);
-    long count();
+@Repository
+public interface TelematicsEventRepository extends JpaRepository<TelematicsEvent, Long> {
 }
