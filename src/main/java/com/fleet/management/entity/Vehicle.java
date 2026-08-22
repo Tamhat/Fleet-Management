@@ -1,20 +1,48 @@
 package com.fleet.management.entity;
 
+import jakarta.persistence.*;
+import jakarta.validation.constraints.*;
+import lombok.*;
 import java.time.LocalDate;
 import java.util.List;
 
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+@Entity
+@Table(name = "vehicles")
 public class Vehicle {
 
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long vehicleId;
     private Long fleetGroupId;
+    @NotBlank(message = "make is required")
+    @NotBlank(message = "make is required")
     private String make;
+    @NotBlank(message = "model is required")
+    @NotBlank(message = "model is required")
     private String model;
     private Integer year;
+    @NotBlank(message = "registrationNumber is required")
+    @NotBlank(message = "registrationNumber is required")
     private String registrationNumber;
+    @NotBlank(message = "vin is required")
+    @NotBlank(message = "vin is required")
     private String vin;
+    @Enumerated(EnumType.STRING)
+    @Enumerated(EnumType.STRING)
     private VehicleType vehicleType;
+    @Enumerated(EnumType.STRING)
+    @Enumerated(EnumType.STRING)
     private FuelType fuelType;
     private Double odometerReading;
+    @Enumerated(EnumType.STRING)
+    @Enumerated(EnumType.STRING)
     private VehicleStatus status;
     private LocalDate purchaseDate;
 
