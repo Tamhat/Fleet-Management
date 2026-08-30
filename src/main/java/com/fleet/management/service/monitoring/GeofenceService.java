@@ -1,4 +1,4 @@
-package com.fleet.management.service;
+package com.fleet.management.service.monitoring;
 
 public class GeofenceService {
 
